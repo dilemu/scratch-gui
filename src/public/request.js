@@ -3,7 +3,7 @@
  */
  
 // 全局路径
-const commonUrl = 'http://139.196.77.69:60002'
+const commonUrl = 'http://43.133.10.226:60002'
 export const parseJSON = function (response) {
     return response.json();
 };
