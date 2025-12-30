@@ -4,7 +4,7 @@
   "description": "Scratch for Delightmom",
   "main": "./dist/scratch-gui.js",
   "scripts": {
-    "link": "npm link delightmom-scratch-blocks delightmom-scratch-vm delightmom-scratch-l10n",
+    "link": "npm link delightmom-scratch-blocks delightmom-scratch-vm delightmom-scratch-l10n --force",
     "build": "npm run clean && webpack --colors --bail",
     "clean": "rimraf ./build && mkdirp build && rimraf ./dist && mkdirp dist",
     "deploy": "touch build/.nojekyll && gh-pages -t -d build -m \"Build for $(git log --pretty=format:%H -n1) [skip ci]\"",
